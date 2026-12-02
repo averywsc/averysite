@@ -862,6 +862,15 @@ img {
   color: var(--ink);
 }
 
+.album-title--layla {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 37px;
+  letter-spacing: 0.02em;
+  color: #f0e4d4;
+}
+
 .album-title--after-the-rain {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-weight: 400;

@@ -133,13 +133,13 @@ async function boot() {
     navRight.insertBefore(randomBtn, allPhotosBtn || null)
   }
 
-  // Sleek touch-draggable 3D timeline scrubber for effortless mobile navigation across all 375 photos
+  // Sleek touch-draggable 3D timeline scrubber for effortless mobile navigation across all 409 photos
   const mobileScrubber = document.createElement('div')
   mobileScrubber.className = 'mobile-scrubber'
   mobileScrubber.id = 'mobileScrubber'
   mobileScrubber.setAttribute('aria-label', 'Scrub through 3D photo gallery')
   mobileScrubber.innerHTML = `
-    <span class="mobile-scrubber__label" id="scrubberLabel">001 / 375</span>
+    <span class="mobile-scrubber__label" id="scrubberLabel">001 / 409</span>
     <div class="mobile-scrubber__track" id="scrubberTrack">
       <div class="mobile-scrubber__fill" id="scrubberFill"></div>
       <div class="mobile-scrubber__thumb" id="scrubberThumb"></div>

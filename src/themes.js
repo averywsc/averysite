@@ -457,7 +457,7 @@ export function initThemes() {
       if (dir === 'home') {
         await streamLines([
           `<span class="wt-dim">Mode                 Items Name</span>`,
-          `d----                  375 <button type="button" class="wt-link" data-wt-run="cd photos">photos\\</button>`,
+          `d----                  409 <button type="button" class="wt-link" data-wt-run="cd photos">photos\\</button>`,
           `d----                   95 <button type="button" class="wt-link" data-wt-run="cd code">code\\</button>`,
           `d----                   15 <button type="button" class="wt-link" data-wt-run="cd scripts">scripts\\</button>`,
           `d----                   16 <button type="button" class="wt-link" data-wt-run="cd music">music\\</button>`,
@@ -532,7 +532,7 @@ export function initThemes() {
         return
       }
       if (dir === 'photos') {
-        const stopSpin = startSpinner('Sorting 375 frames by color spectrum', token)
+        const stopSpin = startSpinner('Sorting 409 frames by color spectrum', token)
         const [photos] = await Promise.all([loadColorOrderedPhotos(meta.base), sleep(420)])
         stopSpin()
         if (token !== streamToken) return
@@ -646,7 +646,7 @@ export function initThemes() {
       } else if (cmd === 'hack') {
         await streamLines([
           `<span class="wt-g">[01/04] bypassing mainframe firewall...</span>`,
-          `<span class="wt-g">[02/04] decrypting 375 raw jpegs...</span>`,
+          `<span class="wt-g">[02/04] decrypting 409 raw jpegs...</span>`,
           `<span class="wt-g">[03/04] downloading avery's unfinished beats...</span>`,
           `<span class="wt-c">[04/04] ACCESS GRANTED (jk this is a static site)</span>`,
         ], token, { minDelay: 95, maxDelay: 150, batch: 1 })
@@ -690,7 +690,7 @@ export function initThemes() {
       } else if (cmd === 'tree') {
         await streamLines([
           `C:\\USERS\\VISITOR\\AVERYBEUTH.XYZ`,
-          `├───photos   (375 color-ordered frames)`,
+          `├───photos   (409 color-ordered frames)`,
           `├───code     (6 main + 89 archive)`,
           `├───scripts  (original screenplays + PDFs)`,
           `├───music    (albums, EPs, singles + bebeat)`,
@@ -1576,7 +1576,7 @@ export function initThemes() {
           <h1>photos (sorted by color)</h1>
           <p>click any photo to look at it bigger. the tape is decorative.</p>
         </header>
-        <div id="sillyPhotoSlot"><div class="tp-loading">Sorting 375 photos by color...</div></div>
+        <div id="sillyPhotoSlot"><div class="tp-loading">Sorting 409 photos by color...</div></div>
       `
       document.body.appendChild(page)
       page.querySelector('[data-tp-themes]')?.addEventListener('click', () => togglePopover())
@@ -1605,7 +1605,7 @@ export function initThemes() {
           </div>
           <p class="silly-note">welcome to the comic sans edition of my website. everything still works, it just looks like i built it in paint.</p>
           <div class="silly-links-wrap">
-            <a class="silly-link-box" href="./?photos=1"><strong>photos</strong><span>375 color-sorted, taped to the fridge</span></a>
+            <a class="silly-link-box" href="./?photos=1"><strong>photos</strong><span>409 color-sorted, taped to the fridge</span></a>
             <a class="silly-link-box" href="./code.html"><strong>code</strong><span>89+ things i made instead of studying</span></a>
             <a class="silly-link-box" href="./scripts/index.html"><strong>scripts</strong><span>words people say in movies</span></a>
             <a class="silly-link-box" href="./music.html"><strong>music</strong><span>beeps, boops and piano</span></a>
@@ -1794,7 +1794,7 @@ export function initThemes() {
           <section class="paper-front-grid" id="paper-lead">
             <div class="paper-lead">
               <span class="paper-kicker">FRONT PAGE FEATURE</span>
-              <h2>Local Creator Publishes 89+ Open-Source Tools, Films, Screenplays &amp; 375 Photographs</h2>
+              <h2>Local Creator Publishes 95+ Open-Source Tools, Films, Screenplays &amp; 409 Photographs</h2>
               <div class="paper-byline">By Avery Beuth &middot; Staff Correspondent &middot; <a href="https://instagram.com/avery.beuth" target="_blank" rel="noopener">@avery.beuth</a> &middot; <a href="https://github.com/averywsc" target="_blank" rel="noopener">github.com/averywsc</a></div>
               <p class="paper-dropcap">Everything on averybeuth.xyz is assembled below in a single uninterrupted broadsheet edition. Scroll down to read the software feature stories and classifieds archive, watch short films, inspect original screenplays, listen to albums and EPs, or browse the full 375-plate color-ordered photographic contact sheet.</p>
             </div>
@@ -1831,7 +1831,7 @@ export function initThemes() {
 
           <section class="paper-section" id="paper-photos">
             <div class="paper-sec-head"><span class="paper-kicker">SECTION V &middot; PHOTOGRAPHIC ARCHIVE</span><h2>Color-Ordered Contact Sheet</h2></div>
-            <div id="paperPhotosSlot"><p class="paper-loading">Sorting 375 plates by spectrum...</p></div>
+            <div id="paperPhotosSlot"><p class="paper-loading">Sorting 409 plates by spectrum...</p></div>
           </section>
         </article>
       `
@@ -2012,8 +2012,8 @@ export function initThemes() {
           </div>
 
           <div class="cobalt-block" data-csec="photos">
-            <div class="cobalt-sec-bar"><span>SHEET S-04 // CHROMATIC PHOTOGRAPHIC MATRIX</span><span>375 SPECIMENS</span></div>
-            <div id="cobaltPhotosSlot"><div class="tp-loading">Plotting 375 color specimens...</div></div>
+            <div class="cobalt-sec-bar"><span>SHEET S-04 // CHROMATIC PHOTOGRAPHIC MATRIX</span><span>409 SPECIMENS</span></div>
+            <div id="cobaltPhotosSlot"><div class="tp-loading">Plotting 409 color specimens...</div></div>
           </div>
         </section>
       `

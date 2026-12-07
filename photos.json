@@ -1,13 +1,14 @@
 {
-  "generated": "2026-11-19T23:31:57.734Z",
-  "count": 375,
+  "generated": "2026-12-07T23:40:51.692Z",
+  "count": 409,
   "atlases": [
     "atlas/atlas-0.webp",
     "atlas/atlas-1.webp",
     "atlas/atlas-2.webp",
     "atlas/atlas-3.webp",
     "atlas/atlas-4.webp",
-    "atlas/atlas-5.webp"
+    "atlas/atlas-5.webp",
+    "atlas/atlas-6.webp"
   ],
   "photos": [
     {
@@ -10884,6 +10885,992 @@
       ],
       "luminance": 0.5967,
       "mtimeMs": 1787640411555.5845
+    },
+    {
+      "file": "wellington-01.jpg",
+      "src": "photos/wellington-01.jpg",
+      "tex": {
+        "1024": "tex/wellington-01.1024.webp",
+        "2048": "tex/wellington-01.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0.875,
+        "v0": 0.125,
+        "u1": 1,
+        "v1": 0.25
+      },
+      "width": 1024,
+      "height": 785,
+      "aspect": 1.30446,
+      "avg": "#15130d",
+      "dominant": "#443829",
+      "palette": [
+        "#020202",
+        "#080906",
+        "#10100b",
+        "#1c1911",
+        "#2d261a"
+      ],
+      "luminance": 0.0736,
+      "mtimeMs": 1796686384655.4985
+    },
+    {
+      "file": "wellington-02.jpg",
+      "src": "photos/wellington-02.jpg",
+      "tex": {
+        "1024": "tex/wellington-02.1024.webp",
+        "2048": "tex/wellington-02.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0,
+        "v0": 0,
+        "u1": 0.125,
+        "v1": 0.125
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#606467",
+      "dominant": "#d7dbdc",
+      "palette": [
+        "#091017",
+        "#d7dbdc",
+        "#afaba6",
+        "#202a31",
+        "#505355"
+      ],
+      "luminance": 0.3892,
+      "mtimeMs": 1796686384657.1567
+    },
+    {
+      "file": "wellington-03.jpg",
+      "src": "photos/wellington-03.jpg",
+      "tex": {
+        "1024": "tex/wellington-03.1024.webp",
+        "2048": "tex/wellington-03.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0.125,
+        "v0": 0,
+        "u1": 0.25,
+        "v1": 0.125
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#838e92",
+      "dominant": "#e5ddd8",
+      "palette": [
+        "#999e9e",
+        "#68828e",
+        "#bfb9b3",
+        "#496471",
+        "#2f3339"
+      ],
+      "luminance": 0.5488,
+      "mtimeMs": 1796686384659.2966
+    },
+    {
+      "file": "wellington-04.jpg",
+      "src": "photos/wellington-04.jpg",
+      "tex": {
+        "1024": "tex/wellington-04.1024.webp",
+        "2048": "tex/wellington-04.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0.25,
+        "v0": 0,
+        "u1": 0.375,
+        "v1": 0.125
+      },
+      "width": 1024,
+      "height": 694,
+      "aspect": 1.4755,
+      "avg": "#5c6f7a",
+      "dominant": "#9ea3a3",
+      "palette": [
+        "#919493",
+        "#0c3751",
+        "#2b4a61",
+        "#9ea3a3",
+        "#7f8486"
+      ],
+      "luminance": 0.4222,
+      "mtimeMs": 1796686384661.461
+    },
+    {
+      "file": "wellington-05.jpg",
+      "src": "photos/wellington-05.jpg",
+      "tex": {
+        "1024": "tex/wellington-05.1024.webp",
+        "2048": "tex/wellington-05.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0.375,
+        "v0": 0,
+        "u1": 0.5,
+        "v1": 0.125
+      },
+      "width": 1024,
+      "height": 794,
+      "aspect": 1.28967,
+      "avg": "#1d1e1a",
+      "dominant": "#cdc0b4",
+      "palette": [
+        "#020503",
+        "#303629",
+        "#6f6552",
+        "#000101",
+        "#0f150f"
+      ],
+      "luminance": 0.1171,
+      "mtimeMs": 1796686384664.1714
+    },
+    {
+      "file": "wellington-06.jpg",
+      "src": "photos/wellington-06.jpg",
+      "tex": {
+        "1024": "tex/wellington-06.1024.webp",
+        "2048": "tex/wellington-06.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0.5,
+        "v0": 0,
+        "u1": 0.625,
+        "v1": 0.125
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#716d55",
+      "dominant": "#deceb3",
+      "palette": [
+        "#7d785a",
+        "#62634c",
+        "#434333",
+        "#ad9e80",
+        "#1c2017"
+      ],
+      "luminance": 0.4229,
+      "mtimeMs": 1796686384668.66
+    },
+    {
+      "file": "wellington-07.jpg",
+      "src": "photos/wellington-07.jpg",
+      "tex": {
+        "1024": "tex/wellington-07.1024.webp",
+        "2048": "tex/wellington-07.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0.625,
+        "v0": 0,
+        "u1": 0.75,
+        "v1": 0.125
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#aba596",
+      "dominant": "#ccc5b5",
+      "palette": [
+        "#ccc5b5",
+        "#c5bdaa",
+        "#141511",
+        "#d4ccc0",
+        "#b0a991"
+      ],
+      "luminance": 0.6481,
+      "mtimeMs": 1796686384671.7734
+    },
+    {
+      "file": "wellington-08.jpg",
+      "src": "photos/wellington-08.jpg",
+      "tex": {
+        "1024": "tex/wellington-08.1024.webp",
+        "2048": "tex/wellington-08.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0.75,
+        "v0": 0,
+        "u1": 0.875,
+        "v1": 0.125
+      },
+      "width": 1024,
+      "height": 735,
+      "aspect": 1.3932,
+      "avg": "#0f0d07",
+      "dominant": "#3a3628",
+      "palette": [
+        "#060500",
+        "#090702",
+        "#0d0a05",
+        "#13110a",
+        "#1f1c14"
+      ],
+      "luminance": 0.0498,
+      "mtimeMs": 1796686384674.0645
+    },
+    {
+      "file": "wellington-09.jpg",
+      "src": "photos/wellington-09.jpg",
+      "tex": {
+        "1024": "tex/wellington-09.1024.webp",
+        "2048": "tex/wellington-09.2048.webp"
+      },
+      "atlas": {
+        "page": 5,
+        "u0": 0.875,
+        "v0": 0,
+        "u1": 1,
+        "v1": 0.125
+      },
+      "width": 1024,
+      "height": 666,
+      "aspect": 1.53754,
+      "avg": "#0a0a05",
+      "dominant": "#7a653b",
+      "palette": [
+        "#010302",
+        "#030502",
+        "#171307",
+        "#000101",
+        "#7a653b"
+      ],
+      "luminance": 0.0376,
+      "mtimeMs": 1796686384676.3022
+    },
+    {
+      "file": "wellington-10.jpg",
+      "src": "photos/wellington-10.jpg",
+      "tex": {
+        "1024": "tex/wellington-10.1024.webp",
+        "2048": "tex/wellington-10.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0,
+        "v0": 0.875,
+        "u1": 0.125,
+        "v1": 1
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#070503",
+      "dominant": "#2e1d0d",
+      "palette": [
+        "#010101",
+        "#030302",
+        "#0b0803",
+        "#181007",
+        "#2e1d0d"
+      ],
+      "luminance": 0.0213,
+      "mtimeMs": 1796686384678.5269
+    },
+    {
+      "file": "wellington-11.jpg",
+      "src": "photos/wellington-11.jpg",
+      "tex": {
+        "1024": "tex/wellington-11.1024.webp",
+        "2048": "tex/wellington-11.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.125,
+        "v0": 0.875,
+        "u1": 0.25,
+        "v1": 1
+      },
+      "width": 1024,
+      "height": 488,
+      "aspect": 2.09836,
+      "avg": "#987555",
+      "dominant": "#a17852",
+      "palette": [
+        "#a17852",
+        "#976a44",
+        "#afa091",
+        "#7e5636",
+        "#a68668"
+      ],
+      "luminance": 0.4783,
+      "mtimeMs": 1796686398750.153
+    },
+    {
+      "file": "wellington-12.jpg",
+      "src": "photos/wellington-12.jpg",
+      "tex": {
+        "1024": "tex/wellington-12.1024.webp",
+        "2048": "tex/wellington-12.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.25,
+        "v0": 0.875,
+        "u1": 0.375,
+        "v1": 1
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#16170d",
+      "dominant": "#57350c",
+      "palette": [
+        "#11170d",
+        "#030c0e",
+        "#1c1b0c",
+        "#08110e",
+        "#30230b"
+      ],
+      "luminance": 0.0867,
+      "mtimeMs": 1796686398753.3027
+    },
+    {
+      "file": "wellington-13.jpg",
+      "src": "photos/wellington-13.jpg",
+      "tex": {
+        "1024": "tex/wellington-13.1024.webp",
+        "2048": "tex/wellington-13.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.375,
+        "v0": 0.875,
+        "u1": 0.5,
+        "v1": 1
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#070503",
+      "dominant": "#241a0d",
+      "palette": [
+        "#010101",
+        "#030302",
+        "#140e05",
+        "#090703",
+        "#000000"
+      ],
+      "luminance": 0.0201,
+      "mtimeMs": 1796686398754.9646
+    },
+    {
+      "file": "wellington-14.jpg",
+      "src": "photos/wellington-14.jpg",
+      "tex": {
+        "1024": "tex/wellington-14.1024.webp",
+        "2048": "tex/wellington-14.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.5,
+        "v0": 0.875,
+        "u1": 0.625,
+        "v1": 1
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#060401",
+      "dominant": "#2b1401",
+      "palette": [
+        "#030302",
+        "#010201",
+        "#080601",
+        "#130a01",
+        "#2b1401"
+      ],
+      "luminance": 0.0177,
+      "mtimeMs": 1796686398757.9739
+    },
+    {
+      "file": "wellington-15.jpg",
+      "src": "photos/wellington-15.jpg",
+      "tex": {
+        "1024": "tex/wellington-15.1024.webp",
+        "2048": "tex/wellington-15.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.625,
+        "v0": 0.875,
+        "u1": 0.75,
+        "v1": 1
+      },
+      "width": 1024,
+      "height": 649,
+      "aspect": 1.57781,
+      "avg": "#908572",
+      "dominant": "#f0e4d7",
+      "palette": [
+        "#040803",
+        "#cab491",
+        "#f0e4d7",
+        "#dac7ab",
+        "#a69678"
+      ],
+      "luminance": 0.5266,
+      "mtimeMs": 1796686398760.975
+    },
+    {
+      "file": "wellington-16.jpg",
+      "src": "photos/wellington-16.jpg",
+      "tex": {
+        "1024": "tex/wellington-16.1024.webp",
+        "2048": "tex/wellington-16.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.75,
+        "v0": 0.875,
+        "u1": 0.875,
+        "v1": 1
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#190a08",
+      "dominant": "#450202",
+      "palette": [
+        "#060706",
+        "#0d1310",
+        "#280403",
+        "#450202",
+        "#160403"
+      ],
+      "luminance": 0.0502,
+      "mtimeMs": 1796686398762.7605
+    },
+    {
+      "file": "wellington-17.jpg",
+      "src": "photos/wellington-17.jpg",
+      "tex": {
+        "1024": "tex/wellington-17.1024.webp",
+        "2048": "tex/wellington-17.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.875,
+        "v0": 0.875,
+        "u1": 1,
+        "v1": 1
+      },
+      "width": 1024,
+      "height": 585,
+      "aspect": 1.75043,
+      "avg": "#0d0e11",
+      "dominant": "#202127",
+      "palette": [
+        "#0b0b0d",
+        "#070709",
+        "#050506",
+        "#16171b",
+        "#101114"
+      ],
+      "luminance": 0.0543,
+      "mtimeMs": 1796686398768.0745
+    },
+    {
+      "file": "wellington-18.jpg",
+      "src": "photos/wellington-18.jpg",
+      "tex": {
+        "1024": "tex/wellington-18.1024.webp",
+        "2048": "tex/wellington-18.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0,
+        "v0": 0.75,
+        "u1": 0.125,
+        "v1": 0.875
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#544a33",
+      "dominant": "#aa9773",
+      "palette": [
+        "#666750",
+        "#303424",
+        "#534124",
+        "#1e180a",
+        "#795026"
+      ],
+      "luminance": 0.2928,
+      "mtimeMs": 1796686398773.5183
+    },
+    {
+      "file": "wellington-19.jpg",
+      "src": "photos/wellington-19.jpg",
+      "tex": {
+        "1024": "tex/wellington-19.1024.webp",
+        "2048": "tex/wellington-19.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.125,
+        "v0": 0.75,
+        "u1": 0.25,
+        "v1": 0.875
+      },
+      "width": 682,
+      "height": 1024,
+      "aspect": 0.66602,
+      "avg": "#6a563b",
+      "dominant": "#ccab86",
+      "palette": [
+        "#94795c",
+        "#49351c",
+        "#7d512a",
+        "#1d1e0f",
+        "#4c5346"
+      ],
+      "luminance": 0.3455,
+      "mtimeMs": 1796686398776.056
+    },
+    {
+      "file": "wellington-20.jpg",
+      "src": "photos/wellington-20.jpg",
+      "tex": {
+        "1024": "tex/wellington-20.1024.webp",
+        "2048": "tex/wellington-20.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.25,
+        "v0": 0.75,
+        "u1": 0.375,
+        "v1": 0.875
+      },
+      "width": 1024,
+      "height": 656,
+      "aspect": 1.56098,
+      "avg": "#967b73",
+      "dominant": "#a98d80",
+      "palette": [
+        "#a98d80",
+        "#9f8377",
+        "#91756e",
+        "#7f6564",
+        "#b49787"
+      ],
+      "luminance": 0.5033,
+      "mtimeMs": 1796686398779.0952
+    },
+    {
+      "file": "wellington-21.jpg",
+      "src": "photos/wellington-21.jpg",
+      "tex": {
+        "1024": "tex/wellington-21.1024.webp",
+        "2048": "tex/wellington-21.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.375,
+        "v0": 0.75,
+        "u1": 0.5,
+        "v1": 0.875
+      },
+      "width": 1024,
+      "height": 649,
+      "aspect": 1.57781,
+      "avg": "#180e11",
+      "dominant": "#a9a19e",
+      "palette": [
+        "#160a0e",
+        "#10070a",
+        "#1f1015",
+        "#0a0406",
+        "#342429"
+      ],
+      "luminance": 0.0633,
+      "mtimeMs": 1796686403790.149
+    },
+    {
+      "file": "wellington-22.jpg",
+      "src": "photos/wellington-22.jpg",
+      "tex": {
+        "1024": "tex/wellington-22.1024.webp",
+        "2048": "tex/wellington-22.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.5,
+        "v0": 0.75,
+        "u1": 0.625,
+        "v1": 0.875
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#39332e",
+      "dominant": "#706050",
+      "palette": [
+        "#564b41",
+        "#0d0f12",
+        "#1b1c1b",
+        "#706050",
+        "#413e37"
+      ],
+      "luminance": 0.2042,
+      "mtimeMs": 1796686403792.3909
+    },
+    {
+      "file": "wellington-23.jpg",
+      "src": "photos/wellington-23.jpg",
+      "tex": {
+        "1024": "tex/wellington-23.1024.webp",
+        "2048": "tex/wellington-23.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.625,
+        "v0": 0.75,
+        "u1": 0.75,
+        "v1": 0.875
+      },
+      "width": 1024,
+      "height": 601,
+      "aspect": 1.70383,
+      "avg": "#1f211c",
+      "dominant": "#8f8e7d",
+      "palette": [
+        "#040706",
+        "#020302",
+        "#595a4c",
+        "#33362c",
+        "#8f8e7d"
+      ],
+      "luminance": 0.1264,
+      "mtimeMs": 1796686403794.8042
+    },
+    {
+      "file": "wellington-24.jpg",
+      "src": "photos/wellington-24.jpg",
+      "tex": {
+        "1024": "tex/wellington-24.1024.webp",
+        "2048": "tex/wellington-24.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.75,
+        "v0": 0.75,
+        "u1": 0.875,
+        "v1": 0.875
+      },
+      "width": 1024,
+      "height": 578,
+      "aspect": 1.77163,
+      "avg": "#131415",
+      "dominant": "#6f6457",
+      "palette": [
+        "#090b0f",
+        "#0c0e10",
+        "#111212",
+        "#1b1b19",
+        "#2e2e2a"
+      ],
+      "luminance": 0.0787,
+      "mtimeMs": 1796686403797.0356
+    },
+    {
+      "file": "wellington-25.jpg",
+      "src": "photos/wellington-25.jpg",
+      "tex": {
+        "1024": "tex/wellington-25.1024.webp",
+        "2048": "tex/wellington-25.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.875,
+        "v0": 0.75,
+        "u1": 1,
+        "v1": 0.875
+      },
+      "width": 1024,
+      "height": 728,
+      "aspect": 1.40659,
+      "avg": "#754430",
+      "dominant": "#7b4732",
+      "palette": [
+        "#7b4732",
+        "#71412e",
+        "#824c36",
+        "#61392a",
+        "#8e553d"
+      ],
+      "luminance": 0.302,
+      "mtimeMs": 1796686403799.7046
+    },
+    {
+      "file": "wellington-26.jpg",
+      "src": "photos/wellington-26.jpg",
+      "tex": {
+        "1024": "tex/wellington-26.1024.webp",
+        "2048": "tex/wellington-26.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0,
+        "v0": 0.625,
+        "u1": 0.125,
+        "v1": 0.75
+      },
+      "width": 1024,
+      "height": 697,
+      "aspect": 1.46915,
+      "avg": "#393933",
+      "dominant": "#ccceca",
+      "palette": [
+        "#070604",
+        "#10110d",
+        "#282a24",
+        "#4d4c40",
+        "#ccceca"
+      ],
+      "luminance": 0.2212,
+      "mtimeMs": 1796686403802.846
+    },
+    {
+      "file": "wellington-27.jpg",
+      "src": "photos/wellington-27.jpg",
+      "tex": {
+        "1024": "tex/wellington-27.1024.webp",
+        "2048": "tex/wellington-27.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.125,
+        "v0": 0.625,
+        "u1": 0.25,
+        "v1": 0.75
+      },
+      "width": 1024,
+      "height": 533,
+      "aspect": 1.9212,
+      "avg": "#15150c",
+      "dominant": "#333021",
+      "palette": [
+        "#111108",
+        "#13140a",
+        "#0e0e06",
+        "#18190e",
+        "#222215"
+      ],
+      "luminance": 0.081,
+      "mtimeMs": 1796686403805.0432
+    },
+    {
+      "file": "wellington-28.jpg",
+      "src": "photos/wellington-28.jpg",
+      "tex": {
+        "1024": "tex/wellington-28.1024.webp",
+        "2048": "tex/wellington-28.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.25,
+        "v0": 0.625,
+        "u1": 0.375,
+        "v1": 0.75
+      },
+      "width": 1024,
+      "height": 735,
+      "aspect": 1.3932,
+      "avg": "#d5c7b1",
+      "dominant": "#e8dcc8",
+      "palette": [
+        "#d9ccb4",
+        "#cec0a7",
+        "#e2d6c0",
+        "#e8dcc8",
+        "#b3a690"
+      ],
+      "luminance": 0.7871,
+      "mtimeMs": 1796686403806.682
+    },
+    {
+      "file": "wellington-29.jpg",
+      "src": "photos/wellington-29.jpg",
+      "tex": {
+        "1024": "tex/wellington-29.1024.webp",
+        "2048": "tex/wellington-29.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.375,
+        "v0": 0.625,
+        "u1": 0.5,
+        "v1": 0.75
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#1b1f21",
+      "dominant": "#9da0a3",
+      "palette": [
+        "#0b1013",
+        "#13191c",
+        "#060b0e",
+        "#282c2c",
+        "#4a4642"
+      ],
+      "luminance": 0.1177,
+      "mtimeMs": 1796686407706.089
+    },
+    {
+      "file": "wellington-30.jpg",
+      "src": "photos/wellington-30.jpg",
+      "tex": {
+        "1024": "tex/wellington-30.1024.webp",
+        "2048": "tex/wellington-30.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.5,
+        "v0": 0.625,
+        "u1": 0.625,
+        "v1": 0.75
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#283635",
+      "dominant": "#768e88",
+      "palette": [
+        "#19211f",
+        "#1a2423",
+        "#2d4242",
+        "#475f5d",
+        "#203233"
+      ],
+      "luminance": 0.201,
+      "mtimeMs": 1796686407708.2742
+    },
+    {
+      "file": "wellington-31.jpg",
+      "src": "photos/wellington-31.jpg",
+      "tex": {
+        "1024": "tex/wellington-31.1024.webp",
+        "2048": "tex/wellington-31.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.625,
+        "v0": 0.625,
+        "u1": 0.75,
+        "v1": 0.75
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#393a2d",
+      "dominant": "#d0c2a4",
+      "palette": [
+        "#030601",
+        "#d0c2a4",
+        "#0b190f",
+        "#383b28",
+        "#82785d"
+      ],
+      "luminance": 0.2234,
+      "mtimeMs": 1796686407710.4724
+    },
+    {
+      "file": "wellington-32.jpg",
+      "src": "photos/wellington-32.jpg",
+      "tex": {
+        "1024": "tex/wellington-32.1024.webp",
+        "2048": "tex/wellington-32.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.75,
+        "v0": 0.625,
+        "u1": 0.875,
+        "v1": 0.75
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#53462c",
+      "dominant": "#af9161",
+      "palette": [
+        "#262315",
+        "#af9161",
+        "#3b3520",
+        "#877146",
+        "#171309"
+      ],
+      "luminance": 0.2786,
+      "mtimeMs": 1796686407712.7046
+    },
+    {
+      "file": "wellington-33.jpg",
+      "src": "photos/wellington-33.jpg",
+      "tex": {
+        "1024": "tex/wellington-33.1024.webp",
+        "2048": "tex/wellington-33.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0.875,
+        "v0": 0.625,
+        "u1": 1,
+        "v1": 0.75
+      },
+      "width": 1024,
+      "height": 669,
+      "aspect": 1.53064,
+      "avg": "#373e42",
+      "dominant": "#8f8f84",
+      "palette": [
+        "#010a16",
+        "#0d1a25",
+        "#8f8f84",
+        "#253138",
+        "#3f464a"
+      ],
+      "luminance": 0.2386,
+      "mtimeMs": 1796686407714.9517
+    },
+    {
+      "file": "wellington-34.jpg",
+      "src": "photos/wellington-34.jpg",
+      "tex": {
+        "1024": "tex/wellington-34.1024.webp",
+        "2048": "tex/wellington-34.2048.webp"
+      },
+      "atlas": {
+        "page": 6,
+        "u0": 0,
+        "v0": 0.5,
+        "u1": 0.125,
+        "v1": 0.625
+      },
+      "width": 1024,
+      "height": 682,
+      "aspect": 1.50147,
+      "avg": "#2d332c",
+      "dominant": "#817057",
+      "palette": [
+        "#040b0c",
+        "#1e302d",
+        "#353d35",
+        "#0c191a",
+        "#817057"
+      ],
+      "luminance": 0.1919,
+      "mtimeMs": 1796686407718.8716
     }
   ]
 }

@@ -891,6 +891,15 @@ img {
   color: var(--ink);
 }
 
+.album-title--ganymede {
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 31px;
+  letter-spacing: 0.04em;
+  color: #f4eed0;
+  text-shadow: 2px 2px 0 rgba(22, 60, 186, 0.85);
+}
+
 .album-title--callisto {
   font-family: 'Lora', Georgia, serif;
   font-weight: 700;

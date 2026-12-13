@@ -541,6 +541,35 @@ img {
   color: var(--ink-soft);
 }
 
+.project-actions {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.project-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease), background-color 0.25s var(--ease);
+}
+
+.project-action-link:hover {
+  color: var(--ink);
+  border-color: var(--ink-soft);
+  background: var(--surface-hover);
+}
+
 .archive-row {
   display: grid;
   grid-template-columns: 124px minmax(0, 1fr);

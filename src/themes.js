@@ -460,7 +460,7 @@ export function initThemes() {
           `d----                  409 <button type="button" class="wt-link" data-wt-run="cd photos">photos\\</button>`,
           `d----                   95 <button type="button" class="wt-link" data-wt-run="cd code">code\\</button>`,
           `d----                   15 <button type="button" class="wt-link" data-wt-run="cd scripts">scripts\\</button>`,
-          `d----                   16 <button type="button" class="wt-link" data-wt-run="cd music">music\\</button>`,
+          `d----                   17 <button type="button" class="wt-link" data-wt-run="cd music">music\\</button>`,
           `d----                    3 <button type="button" class="wt-link" data-wt-run="cd films">films\\</button>`,
         ], token, { minDelay: 65, maxDelay: 110, batch: 1 })
         return

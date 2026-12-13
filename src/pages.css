@@ -891,6 +891,16 @@ img {
   color: var(--ink);
 }
 
+.album-title--callisto {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 35px;
+  letter-spacing: 0.01em;
+  color: #f6a96e;
+  text-shadow: 0 2px 18px rgba(176, 62, 114, 0.42);
+}
+
 .album-title--layla {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-weight: 400;
